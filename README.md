@@ -2,8 +2,6 @@
 
 
 
-`python · backend · building things`
-
 <br>
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9)
