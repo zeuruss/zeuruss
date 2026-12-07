@@ -1,6 +1,6 @@
 <div align="center">
 
-### ◈ `zeuruss` ◈
+
 
 `python · backend · building things`
 
@@ -15,8 +15,4 @@
 
 </div>
 
-```yaml
-# about.yml
-name: Amir Khafizov
-focus: backend development (Python / FastAPI)
-currently_building: expense_tracker
+
